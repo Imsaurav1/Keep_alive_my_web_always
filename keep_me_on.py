@@ -22,7 +22,7 @@ URLS_TO_PING = [
     "https://login-backend-61b8.onrender.com",
     "https://leetcosite.onrender.com",
     "https://mithilaartgallery-backend.onrender.com",
-    "https://tic-tac-toe-multiplayer.saurabhjha.site",
+    "https://tic-tac-toe-muldevice.onrender.com",
     "https://keep-alive-my-web-always.onrender.com"
 ]
 
