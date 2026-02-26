@@ -17,7 +17,8 @@ URLS_TO_PING = [
     "https://login-backend-61b8.onrender.com",
     "https://leetcosite.onrender.com",
     "https://mithilaartgallery-backend.onrender.com",
-    "https://tic-tac-toe-multiplayer.saurabhjha.site"
+    "https://tic-tac-toe-multiplayer.saurabhjha.site",
+    "https://keep-alive-my-web-always.onrender.com"
 ]
 
 PING_INTERVAL_MINUTES = 14          # ping every 14 minutes
