@@ -9,10 +9,15 @@ from datetime import datetime
 
 URLS_TO_PING = [
     # Add your API endpoints and website URLs here
-    "https://your-website.com",
-    "https://your-api.onrender.com/health",
-    "https://your-api.railway.app/ping",
-    # "https://another-api.com/endpoint",
+    "https://ai-pdf-analyzer-ktoo.onrender.com",
+    "https://syneixai.saurabhjha.co.in",
+    "https://studymaterial-1heb.onrender.com",
+    "https://another-api.com/endpoint",
+    "https://blogger-post-j1dx.onrender.com",
+    "https://login-backend-61b8.onrender.com",
+    "https://leetcosite.onrender.com",
+    "https://mithilaartgallery-backend.onrender.com",
+    "https://tic-tac-toe-multiplayer.saurabhjha.site"
 ]
 
 PING_INTERVAL_MINUTES = 14          # ping every 14 minutes
