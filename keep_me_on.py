@@ -23,7 +23,8 @@ URLS_TO_PING = [
     "https://leetcosite.onrender.com",
     "https://mithilaartgallery-backend.onrender.com",
     "https://tic-tac-toe-muldevice.onrender.com",
-    "https://keep-alive-my-web-always.onrender.com"
+    "https://keep-alive-my-web-always.onrender.com",
+    "https://auto-news-article-posting-agent.onrender.com"
 ]
 
 
