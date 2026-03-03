@@ -24,7 +24,9 @@ URLS_TO_PING = [
     "https://mithilaartgallery-backend.onrender.com",
     "https://tic-tac-toe-muldevice.onrender.com",
     "https://keep-alive-my-web-always.onrender.com",
-    "https://auto-news-article-posting-agent.onrender.com"
+    "https://auto-news-article-posting-agent.onrender.com",
+    "https://shiva-marg.onrender.com/api/health"
+
 ]
 
 
